@@ -235,52 +235,52 @@
   "videos": [
     {
       "file": "assets/videos/video-01.mp4",
-      "title": "جولة تنفيذ جدار تلفاز ببديل الخشب والإضاءة المخفية",
+      "title": "تشطيب بديل الرخام والخشب مع إضاءة مخفية دافئة",
       "poster": "assets/videos/posters/video-01.jpg",
       "w": 464,
       "h": 832,
       "duration": "0:15",
-      "category": "tv"
+      "category": "decor"
     },
     {
       "file": "assets/videos/video-02.mp4",
-      "title": "تشطيب صالة استقبال عصرية بإضاءة دافئة",
+      "title": "تأسيس وتنفيذ ديكورات الجدران والمغاسل في الموقع",
       "poster": "assets/videos/posters/video-02.jpg",
       "w": 464,
       "h": 832,
       "duration": "0:14",
-      "category": "rooms"
+      "category": "execution"
     },
     {
       "file": "assets/videos/video-03.mp4",
-      "title": "تفاصيل تنفيذ مدخل ومرايا بإضاءة محيطية",
+      "title": "تركيب وتأسيس ديكور جدار شاشة بالجبس بورد",
       "poster": "assets/videos/posters/video-03.jpg",
       "w": 576,
       "h": 768,
       "duration": "0:04",
-      "category": "decor"
+      "category": "execution"
     },
     {
       "file": "assets/videos/video-04.mp4",
-      "title": "مراحل العمل والتشطيب الدقيق في الموقع",
+      "title": "غرفة نوم جاهزة بتكسيات خشبية وإضاءة سقف مخفية",
       "poster": "assets/videos/posters/video-04.jpg",
       "w": 720,
       "h": 1280,
       "duration": "0:25",
-      "category": "execution"
+      "category": "rooms"
     },
     {
       "file": "assets/videos/video-05.mp4",
-      "title": "تركيب ديكور شاشة تلفاز مع أرفف مضاءة",
+      "title": "تطبيق دهانات جوتن للأسقف والجدران في الموقع",
       "poster": "assets/videos/posters/video-05.jpg",
       "w": 720,
       "h": 1280,
       "duration": "0:35",
-      "category": "tv"
+      "category": "execution"
     },
     {
       "file": "assets/videos/video-06.mp4",
-      "title": "جولة بعد التسليم — دهانات وتشطيب متكامل",
+      "title": "دهان صالة بلون 1065 سيلك أيفوري من جوتن",
       "poster": "assets/videos/posters/video-06.jpg",
       "w": 720,
       "h": 1280,
@@ -289,16 +289,16 @@
     },
     {
       "file": "assets/videos/video-07.mp4",
-      "title": "تأسيس وتنفيذ فوم وبانوهات مع إنارة مخفية",
+      "title": "تشطيب صالة بجبس بورد وإنارة وستارة مخفية",
       "poster": "assets/videos/posters/video-07.jpg",
       "w": 476,
       "h": 848,
       "duration": "0:54",
-      "category": "decor"
+      "category": "rooms"
     },
     {
       "file": "assets/videos/video-08.mp4",
-      "title": "متابعة تنفيذ الجبس بورد والإنارة الخطية",
+      "title": "تجهيز الموقع وأعمال التأسيس والتشطيب",
       "poster": "assets/videos/posters/video-08.jpg",
       "w": 464,
       "h": 832,
@@ -307,34 +307,34 @@
     },
     {
       "file": "assets/videos/video-09.mp4",
-      "title": "واجهة تلفاز مودرن ببديل الرخام والخشب",
+      "title": "تشطيب دهانات وجبس بورد في غرفة مع نافذة",
       "poster": "assets/videos/posters/video-09.jpg",
       "w": 720,
       "h": 1280,
       "duration": "0:15",
-      "category": "tv"
+      "category": "execution"
     },
     {
       "file": "assets/videos/video-10.mp4",
-      "title": "تشطيب غرفة نوم هادئة بتفاصيل إضاءة مخفية",
+      "title": "تطبيق بديل الخشب والرخام مع ليد بروفايل عمودي",
       "poster": "assets/videos/posters/video-10.jpg",
       "w": 720,
       "h": 1280,
       "duration": "0:22",
-      "category": "rooms"
+      "category": "decor"
     },
     {
       "file": "assets/videos/video-11.mp4",
-      "title": "ديكور مدخل ومغسلة بلمسات عصرية",
+      "title": "تنفيذ دهانات الجدران وتأسيس الإنارة",
       "poster": "assets/videos/posters/video-11.jpg",
       "w": 476,
       "h": 846,
       "duration": "1:24",
-      "category": "decor"
+      "category": "execution"
     },
     {
       "file": "assets/videos/video-12.mp4",
-      "title": "معاينة جودة الدهانات والزوايا قبل التسليم",
+      "title": "تفصيل وتثبيت إطار جدار شاشة التلفاز في الموقع",
       "poster": "assets/videos/posters/video-12.jpg",
       "w": 476,
       "h": 846,
