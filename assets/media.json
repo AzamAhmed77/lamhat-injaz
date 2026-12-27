@@ -1,0 +1,345 @@
+{
+  "photos": [
+    {
+      "file": "assets/images/work-01.jpg",
+      "category": "tv",
+      "title": "ديكور جدار تلفاز مع إضاءة مخفية وأرفف",
+      "w": 1024,
+      "h": 1280
+    },
+    {
+      "file": "assets/images/work-02.jpg",
+      "category": "tv",
+      "title": "مكتبة تلفاز عصرية مع مدفأة ديكورية",
+      "w": 828,
+      "h": 628
+    },
+    {
+      "file": "assets/images/work-03.jpg",
+      "category": "tv",
+      "title": "جدار تلفاز بتصميم مودرن وإضاءة جانبية",
+      "w": 720,
+      "h": 666
+    },
+    {
+      "file": "assets/images/work-04.jpg",
+      "category": "tv",
+      "title": "ديكور شاشة تلفاز مع أرفف تخزين مضاءة",
+      "w": 720,
+      "h": 832
+    },
+    {
+      "file": "assets/images/work-05.jpg",
+      "category": "tv",
+      "title": "بديل الخشب لجدار التلفاز مع إضاءة دافئة",
+      "w": 720,
+      "h": 933
+    },
+    {
+      "file": "assets/images/work-06.jpg",
+      "category": "tv",
+      "title": "تشطيب جدار شاشة مع رف عائم",
+      "w": 720,
+      "h": 1075
+    },
+    {
+      "file": "assets/images/work-07.jpg",
+      "category": "tv",
+      "title": "ديكور جداري هادئ لغرفة المعيشة",
+      "w": 720,
+      "h": 877
+    },
+    {
+      "file": "assets/images/work-08.jpg",
+      "category": "tv",
+      "title": "وحدة تلفاز فاخرة باللون الداكن والذهبي",
+      "w": 720,
+      "h": 661
+    },
+    {
+      "file": "assets/images/work-09.jpg",
+      "category": "decor",
+      "title": "مدخل ومغسلة بمرآة دائرية مضاءة",
+      "w": 720,
+      "h": 995
+    },
+    {
+      "file": "assets/images/work-10.jpg",
+      "category": "decor",
+      "title": "ديكور مدخل مع مرآة وورق جدران",
+      "w": 720,
+      "h": 847
+    },
+    {
+      "file": "assets/images/work-11.jpg",
+      "category": "decor",
+      "title": "تصميم مدخل عصري بمرآة نصف دائرية",
+      "w": 720,
+      "h": 817
+    },
+    {
+      "file": "assets/images/work-12.jpg",
+      "category": "decor",
+      "title": "مدخل استقبال بمرآة مستطيلة وإضاءة دافئة",
+      "w": 720,
+      "h": 867
+    },
+    {
+      "file": "assets/images/work-13.jpg",
+      "category": "decor",
+      "title": "تشطيب ممر ومدخل بإضاءة خطية",
+      "w": 720,
+      "h": 948
+    },
+    {
+      "file": "assets/images/work-14.jpg",
+      "category": "decor",
+      "title": "تصميم مدخل استقبال حديث",
+      "w": 720,
+      "h": 838
+    },
+    {
+      "file": "assets/images/work-15.jpg",
+      "category": "decor",
+      "title": "أفكار مداخل ومرايا عضوية مضاءة",
+      "w": 641,
+      "h": 780
+    },
+    {
+      "file": "assets/images/work-16.jpg",
+      "category": "decor",
+      "title": "مرآة دائرية مع تجليد خشبي وأرفف",
+      "w": 658,
+      "h": 823
+    },
+    {
+      "file": "assets/images/work-17.jpg",
+      "category": "decor",
+      "title": "فوم جداري وبانوهات كلاسيكية",
+      "w": 720,
+      "h": 854
+    },
+    {
+      "file": "assets/images/work-18.jpg",
+      "category": "decor",
+      "title": "مرآة مدخل بإضاءة محيطية متكاملة",
+      "w": 720,
+      "h": 846
+    },
+    {
+      "file": "assets/images/work-19.jpg",
+      "category": "decor",
+      "title": "تشطيب مدخل فاخر بإضاءة مخفية",
+      "w": 720,
+      "h": 861
+    },
+    {
+      "file": "assets/images/work-20.jpg",
+      "category": "rooms",
+      "title": "غرفة نوم بتصميم حديث وإضاءة هادئة",
+      "w": 720,
+      "h": 1028
+    },
+    {
+      "file": "assets/images/work-21.jpg",
+      "category": "rooms",
+      "title": "تصميم غرفة نوم مع بانوهات وإضاءة",
+      "w": 572,
+      "h": 866
+    },
+    {
+      "file": "assets/images/work-22.jpg",
+      "category": "rooms",
+      "title": "غرفة نوم مودرن ببديل الخشب والإضاءة",
+      "w": 720,
+      "h": 693
+    },
+    {
+      "file": "assets/images/work-23.jpg",
+      "category": "rooms",
+      "title": "إضاءة دافئة وتفاصيل فاخرة لغرفة النوم",
+      "w": 625,
+      "h": 855
+    },
+    {
+      "file": "assets/images/work-24.jpg",
+      "category": "rooms",
+      "title": "جدار سرير بتشطيب خشبي وإضاءة عمودية",
+      "w": 632,
+      "h": 852
+    },
+    {
+      "file": "assets/images/work-25.jpg",
+      "category": "rooms",
+      "title": "تطبيق بديل الخشب في غرف النوم",
+      "w": 720,
+      "h": 692
+    },
+    {
+      "file": "assets/images/work-26.jpg",
+      "category": "rooms",
+      "title": "صالة معيشة ببديل الرخام والخشب",
+      "w": 720,
+      "h": 794
+    },
+    {
+      "file": "assets/images/work-27.jpg",
+      "category": "rooms",
+      "title": "تشطيب صالة مودرن بإضاءة مخفية",
+      "w": 720,
+      "h": 746
+    },
+    {
+      "file": "assets/images/work-28.jpg",
+      "category": "rooms",
+      "title": "صالة استقبال فاخرة بارتفاع مزدوج",
+      "w": 720,
+      "h": 776
+    },
+    {
+      "file": "assets/images/work-29.jpg",
+      "category": "rooms",
+      "title": "تصميم غرفة نوم هادئة بخطوط طولية",
+      "w": 720,
+      "h": 801
+    },
+    {
+      "file": "assets/images/work-30.jpg",
+      "category": "rooms",
+      "title": "تشطيب متكامل لغرفة نوم عصرية",
+      "w": 720,
+      "h": 658
+    },
+    {
+      "file": "assets/images/work-31.jpg",
+      "category": "execution",
+      "title": "تجهيز وتنفيذ أعمال الجبس بورد في الموقع",
+      "w": 720,
+      "h": 1280
+    },
+    {
+      "file": "assets/images/work-32.jpg",
+      "category": "execution",
+      "title": "تنفيذ ديكور شاشة وإضاءة مخفية",
+      "w": 864,
+      "h": 1152
+    },
+    {
+      "file": "assets/images/work-33.jpg",
+      "category": "execution",
+      "title": "مراحل تنفيذ الإضاءة والديكور الخشبي",
+      "w": 568,
+      "h": 1280
+    }
+  ],
+  "videos": [
+    {
+      "file": "assets/videos/video-01.mp4",
+      "title": "جولة تنفيذ جدار تلفاز ببديل الخشب والإضاءة المخفية",
+      "poster": "assets/videos/posters/video-01.jpg",
+      "w": 464,
+      "h": 832,
+      "duration": "0:15",
+      "category": "tv"
+    },
+    {
+      "file": "assets/videos/video-02.mp4",
+      "title": "تشطيب صالة استقبال عصرية بإضاءة دافئة",
+      "poster": "assets/videos/posters/video-02.jpg",
+      "w": 464,
+      "h": 832,
+      "duration": "0:14",
+      "category": "rooms"
+    },
+    {
+      "file": "assets/videos/video-03.mp4",
+      "title": "تفاصيل تنفيذ مدخل ومرايا بإضاءة محيطية",
+      "poster": "assets/videos/posters/video-03.jpg",
+      "w": 576,
+      "h": 768,
+      "duration": "0:04",
+      "category": "decor"
+    },
+    {
+      "file": "assets/videos/video-04.mp4",
+      "title": "مراحل العمل والتشطيب الدقيق في الموقع",
+      "poster": "assets/videos/posters/video-04.jpg",
+      "w": 720,
+      "h": 1280,
+      "duration": "0:25",
+      "category": "execution"
+    },
+    {
+      "file": "assets/videos/video-05.mp4",
+      "title": "تركيب ديكور شاشة تلفاز مع أرفف مضاءة",
+      "poster": "assets/videos/posters/video-05.jpg",
+      "w": 720,
+      "h": 1280,
+      "duration": "0:35",
+      "category": "tv"
+    },
+    {
+      "file": "assets/videos/video-06.mp4",
+      "title": "جولة بعد التسليم — دهانات وتشطيب متكامل",
+      "poster": "assets/videos/posters/video-06.jpg",
+      "w": 720,
+      "h": 1280,
+      "duration": "0:39",
+      "category": "rooms"
+    },
+    {
+      "file": "assets/videos/video-07.mp4",
+      "title": "تأسيس وتنفيذ فوم وبانوهات مع إنارة مخفية",
+      "poster": "assets/videos/posters/video-07.jpg",
+      "w": 476,
+      "h": 848,
+      "duration": "0:54",
+      "category": "decor"
+    },
+    {
+      "file": "assets/videos/video-08.mp4",
+      "title": "متابعة تنفيذ الجبس بورد والإنارة الخطية",
+      "poster": "assets/videos/posters/video-08.jpg",
+      "w": 464,
+      "h": 832,
+      "duration": "0:49",
+      "category": "execution"
+    },
+    {
+      "file": "assets/videos/video-09.mp4",
+      "title": "واجهة تلفاز مودرن ببديل الرخام والخشب",
+      "poster": "assets/videos/posters/video-09.jpg",
+      "w": 720,
+      "h": 1280,
+      "duration": "0:15",
+      "category": "tv"
+    },
+    {
+      "file": "assets/videos/video-10.mp4",
+      "title": "تشطيب غرفة نوم هادئة بتفاصيل إضاءة مخفية",
+      "poster": "assets/videos/posters/video-10.jpg",
+      "w": 720,
+      "h": 1280,
+      "duration": "0:22",
+      "category": "rooms"
+    },
+    {
+      "file": "assets/videos/video-11.mp4",
+      "title": "ديكور مدخل ومغسلة بلمسات عصرية",
+      "poster": "assets/videos/posters/video-11.jpg",
+      "w": 476,
+      "h": 846,
+      "duration": "1:24",
+      "category": "decor"
+    },
+    {
+      "file": "assets/videos/video-12.mp4",
+      "title": "معاينة جودة الدهانات والزوايا قبل التسليم",
+      "poster": "assets/videos/posters/video-12.jpg",
+      "w": 476,
+      "h": 846,
+      "duration": "0:24",
+      "category": "execution"
+    }
+  ]
+}

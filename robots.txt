@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://azamahmed77.github.io/lamhat-injaz/sitemap.xml
